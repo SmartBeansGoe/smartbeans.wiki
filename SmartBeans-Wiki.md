@@ -39,9 +39,7 @@ services:
       PGADMIN_DEFAULT_PASSWORD: password
 ```
 
-
-### SmartBeans Installation
-
+### HedgeDoc Installation
 ```yaml
 version: "3"
 services:
@@ -82,3 +80,5 @@ volumes:
   config:
 ```
 
+### SmartBeans Installation
+Look up the [readme](https://github.com/SmartBeansGoe/smartbeans/blob/main/README.md)
